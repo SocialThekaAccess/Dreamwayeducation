@@ -24,6 +24,7 @@ const navLinks = [
   { label: "Countries", path: "/countries" },
   { label: "Testimonials", path: "/testimonials" },
   { label: "FAQ", path: "/faq" },
+  { label: "Blog", path: "/blog" },
   { label: "Contact Us", path: "/contact" },
 ];
 

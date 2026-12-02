@@ -13,6 +13,8 @@ import TestimonialsPage  from "./pages/TestimonialsPage";
 import FaqPage           from "./pages/FaqPage";
 import JobsPage          from "./pages/JobsPage";
 import ContactPage       from "./pages/ContactPage";
+import BlogsPage         from "./pages/BlogsPage";
+import BlogDetailPage    from "./pages/BlogDetailPage";
 import NotFoundPage      from "./pages/NotFoundPage";
 
 export default function App() {
@@ -32,6 +34,8 @@ export default function App() {
             <Route path="/faq"            element={<FaqPage />} />
             <Route path="/jobs"           element={<JobsPage />} />
             <Route path="/contact"        element={<ContactPage />} />
+            <Route path="/blog"           element={<BlogsPage />} />
+            <Route path="/blog/:slug"     element={<BlogDetailPage />} />
             <Route path="*"              element={<NotFoundPage />} />
           </Route>
         </Routes>

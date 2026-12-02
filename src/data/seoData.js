@@ -38,6 +38,12 @@ export const seoData = {
     h1: "What Students Say About Our Study Visa Consultants for Canada in Chandigarh",
     canonical: `${BASE_URL}/testimonials`
   },
+  blog: {
+    title: "Study Abroad & Visa Guides | Dreamway Education Blog",
+    description: "Expert guides on study visas, schooling visas, Canada 2026 rules, and immigration advice from Dreamway Education - trusted visa consultants in Chandigarh.",
+    h1: "Study Abroad Insights & Visa Guides",
+    canonical: `${BASE_URL}/blog`
+  },
   
   // Service detail pages
   serviceDetails: {

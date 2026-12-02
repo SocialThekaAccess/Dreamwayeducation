@@ -7,6 +7,7 @@ const quickLinks = [
   { label: "Testimonial", path: "/testimonials" },
   { label: "Services",    path: "/services" },
   { label: "About",       path: "/about" },
+  { label: "Blog",        path: "/blog" },
   { label: "Contact Us",  path: "/contact" },
   { label: "FAQ",         path: "/faq" },
 ];

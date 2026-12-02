@@ -6,6 +6,7 @@ import CountriesSection from "../components/sections/CountriesSection";
 import WhyUsSection from "../components/sections/WhyUsSection";
 import TestimonialsSection from "../components/sections/TestimonialsSection";
 import FaqSection from "../components/sections/FaqSection";
+import BlogPreviewSection from "../components/sections/BlogPreviewSection";
 import CtaBanner from "../components/sections/CtaBanner";
 
 export default function HomePage() {

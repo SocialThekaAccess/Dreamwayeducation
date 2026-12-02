@@ -13,7 +13,7 @@ export const blogs = [
     category: "Study Visa",
     tags: ["Canada", "Study Permit", "PAL", "PGWP", "2026 Rules"],
     featured: true,
-    image: "/src/assets/images/Study Visa Consultants for Canada in Chandigarh A 2026 Roadmap for Study Permits, PAL and PGWP.png",
+    image: "/Study Visa Consultants for Canada in Chandigarh A 2026 Roadmap for Study Permits, PAL and PGWP.png",
     content: `
 <p>A few years ago, getting a Canadian study permit felt like a predictable checklist: secure an offer, show a modest amount of money, submit the application. That world has changed. Canada now caps the number of new study permits, most college and undergraduate applicants need a provincial attestation letter before they can apply, and the post-study work rules depend heavily on what you study and how well you score in English or French. For students and parents in Chandigarh, Mohali and Panchkula, one wrong choice of programme can affect the next five years.</p>
 
@@ -161,7 +161,7 @@ export const blogs = [
     category: "Schooling Visa",
     tags: ["Schooling Visa", "UK", "Canada", "Parents Guide", "Child Student"],
     featured: true,
-    image: "/src/assets/images/Best Schooling Visa Consultants in Chandigarh A Parent's Guide to Sending Your Child Abroad for School.png",
+    image: "/Best Schooling Visa Consultants in Chandigarh A Parent's Guide to Sending Your Child Abroad for School.png",
     content: `
 <p>Sending a child abroad for university is a big decision. Sending a child abroad for school is bigger. The student is younger, the stakes are emotional as well as financial and the legal requirements are different. Many parents in Chandigarh begin this journey with a search for the <a href="/services/service-schooling-visa-chandigarh">best schooling visa consultants in Chandigarh</a>, but the more important question comes first: is overseas schooling right for my child, and for our family?</p>
 

@@ -156,7 +156,7 @@ export const blogs = [
     metaDescription: "Choosing the best schooling visa consultants in Chandigarh? Compare UK and Canada school routes, parental consent, costs and red flags before your child applies abroad.",
     excerpt: "Sending a child abroad for school is a bigger decision than university. The student is younger, the stakes are emotional as well as financial and the legal requirements are different.",
     author: "Dreamway Education Team",
-    date: "2026-12-01",
+    date: "2026-12-02",
     readTime: "12 min read",
     category: "Schooling Visa",
     tags: ["Schooling Visa", "UK", "Canada", "Parents Guide", "Child Student"],

@@ -454,7 +454,7 @@ export const blogs = [
     category: "Visitor Visa",
     tags: ["UK Visa", "Visa Refusal", "Tourist Visa", "Reapplication", "Visitor Visa"],
     featured: true,
-    image: "/uk-tourist-visa-refusal-guide.png",
+    image: "/UK Tourist Visa Consultant in Chandigarh What to Do After a Visa Refusal and How to Reapply Smarter.png",
     content: `
 <p>A refusal email is one of the worst moments in a visa journey. The flight is booked, the family has been told, the leave is approved, and then a short message arrives with a list of reasons that feel both vague and final. Many families react in one of two ways: they reapply immediately with the same documents, or they give up. Both reactions usually make things worse.</p>
 

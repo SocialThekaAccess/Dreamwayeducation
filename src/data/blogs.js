@@ -287,7 +287,7 @@ export const blogs = [
     category: "Immigration",
     tags: ["Family Immigration", "UK", "Canada", "Dependant Visa", "Study Abroad"],
     featured: true,
-    image: "/overseas-immigration-family-rules.png",
+    image: "/Overseas Immigration Consultants in Chandigarh How Family Rules Should Shape Your Study Abroad Plan.png",
     content: `
 <p>Most study abroad conversations start with the same questions: Which country? Which course? How much will it cost? For married students, parents and anyone planning to take a partner or children along, a fourth question matters just as much and is often asked far too late: who can come with me, and what will they be allowed to do?</p>
 

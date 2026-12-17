@@ -287,7 +287,7 @@ export const blogs = [
     category: "Immigration",
     tags: ["Family Immigration", "UK", "Canada", "Dependant Visa", "Study Abroad"],
     featured: true,
-    image: "/Overseas Immigration Consultants in Chandigarh How Family Rules Should Shape Your Study Abroad Plan.png",
+    image: "/overseas-immigration-consultants-chandigarh-family-rules-2026.png",
     content: `
 <p>Most study abroad conversations start with the same questions: Which country? Which course? How much will it cost? For married students, parents and anyone planning to take a partner or children along, a fourth question matters just as much and is often asked far too late: who can come with me, and what will they be allowed to do?</p>
 
@@ -454,7 +454,7 @@ export const blogs = [
     category: "Visitor Visa",
     tags: ["UK Visa", "Visa Refusal", "Tourist Visa", "Reapplication", "Visitor Visa"],
     featured: true,
-    image: "/UK Tourist Visa Consultant in Chandigarh What to Do After a Visa Refusal and How to Reapply Smarter.png",
+    image: "/uk-tourist-visa-refusal-guide-chandigarh-2026.png",
     content: `
 <p>A refusal email is one of the worst moments in a visa journey. The flight is booked, the family has been told, the leave is approved, and then a short message arrives with a list of reasons that feel both vague and final. Many families react in one of two ways: they reapply immediately with the same documents, or they give up. Both reactions usually make things worse.</p>
 

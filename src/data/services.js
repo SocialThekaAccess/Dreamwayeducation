@@ -10,7 +10,7 @@ export const services = [
   {
     "id": "416",
     "title": "Study Visa",
-    "slug": "service-study-abroad-chandigarh",
+    "slug": "study-visa",
     "content": "Study in top universities worldwide\t\t\t<h1>Study Abroad Consultants in Chandigarh\n</h1>",
     "excerpt": "",
     "order": "0"
@@ -18,7 +18,7 @@ export const services = [
   {
     "id": "420",
     "title": "Schooling VIsa",
-    "slug": "service-schooling-visa-chandigarh",
+    "slug": "schooling-visa",
     "content": "A Strong Start to Your Child’s Global Education\t\t\t<h1>A Strong Start to Your Child's Global Education\n</h1>",
     "excerpt": "",
     "order": "0"
@@ -26,7 +26,7 @@ export const services = [
   {
     "id": "421",
     "title": "Permanent Residency (PR)",
-    "slug": "service-permanent-residency-pr-chandigarh",
+    "slug": "permanent-residency",
     "content": "Settle in your dream country\t\t\t<h1>Permanent Residency (PR) Visa Consultants in Chandigarh\n</h1>",
     "excerpt": "",
     "order": "0"
@@ -34,7 +34,7 @@ export const services = [
   {
     "id": "422",
     "title": "Tourist Visa",
-    "slug": "service-tourist-visa-chandigarh",
+    "slug": "tourist-visa",
     "content": "Travel across the globe with ease\t\t\t<h1>Tourist Visa Consultants in Chandigarh\n</h1>",
     "excerpt": "",
     "order": "0"
@@ -42,7 +42,7 @@ export const services = [
   {
     "id": "845",
     "title": "Business Visa",
-    "slug": "service-business-visa-chandigarh",
+    "slug": "business-visa",
     "content": "Start or expand your business overseas\t\t\t<h1>Business Visa Consultants in Chandigarh\n</h1>",
     "excerpt": "",
     "order": "0"

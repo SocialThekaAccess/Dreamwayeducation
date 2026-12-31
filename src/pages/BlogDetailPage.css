@@ -130,7 +130,7 @@
   border: 6px solid #fff;
   box-shadow: 0 30px 60px -30px rgba(14, 27, 61, 0.6);
 }
-.bd-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bd-cover img { width: 100%; height: 100%; object-fit: contain; object-position: center; background: #f8f9fa; display: block; }
 .bd-fallback {
   width: 100%; height: 100%;
   display: grid; place-items: center;
@@ -392,7 +392,7 @@
   background: var(--navy);
   overflow: hidden;
 }
-.bd-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+.bd-card-media img { width: 100%; height: 100%; object-fit: contain; object-position: center; background: #f8f9fa; display: block; transition: transform 0.5s ease; }
 .bd-card:hover .bd-card-media img { transform: scale(1.05); }
 .bd-badge-float {
   position: absolute; top: 14px; left: 14px;

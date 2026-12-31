@@ -32,7 +32,7 @@ export const serviceContent = {
     ],
   },
 
-  "service-study-abroad-chandigarh": {
+  "study-visa": {
     tagline: "Your Gateway to World-Class Education",
     description:
       "Studying abroad is one of the most transformative decisions of your life. DreamWay Education, Chandigarh's most trusted study visa consultants, help you navigate every step — from choosing the right university to landing at your destination.",
@@ -62,7 +62,7 @@ export const serviceContent = {
     ],
   },
 
-  "service-schooling-visa-chandigarh": {
+  "schooling-visa": {
     tagline: "A Strong Start to Your Child's Global Education",
     description:
       "Give your child the gift of a world-class school education. DreamWay Education specialises in schooling visas, helping families enrol their children in top international schools across Canada, UK, Australia, and Europe.",
@@ -92,7 +92,7 @@ export const serviceContent = {
     ],
   },
 
-  "service-permanent-residency-pr-chandigarh": {
+  "permanent-residency": {
     tagline: "Settle Permanently in Your Dream Country",
     description:
       "Permanent Residency (PR) is the first step to building a new life abroad. DreamWay Education's certified PR consultants in Chandigarh guide you through every requirement — from eligibility checks to final approval — ensuring the best chances of success.",
@@ -122,7 +122,7 @@ export const serviceContent = {
     ],
   },
 
-  "service-tourist-visa-chandigarh": {
+  "tourist-visa": {
     tagline: "Travel the World with Confidence",
     description:
       "Planning an international trip? DreamWay Education's tourist visa consultants in Chandigarh make the application process seamless. Whether it's a family vacation, solo adventure, or honeymoon — we ensure your visa is approved quickly and correctly.",
@@ -152,7 +152,7 @@ export const serviceContent = {
     ],
   },
 
-  "service-business-visa-chandigarh": {
+  "business-visa": {
     tagline: "Expand Your Business Beyond Borders",
     description:
       "Whether you're attending international conferences, exploring business opportunities, or signing deals abroad — DreamWay Education's business visa consultants in Chandigarh help you get the right visa, fast.",

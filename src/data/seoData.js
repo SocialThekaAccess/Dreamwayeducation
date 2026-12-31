@@ -47,17 +47,17 @@ export const seoData = {
   
   // Service detail pages
   serviceDetails: {
-    "service-study-abroad-chandigarh": {
+    "study-visa": {
       title: "Best Study Visa Consultant in Chandigarh | Dreamway Education Experts",
       description: "Dreamway Education is the best study visa consultant in Chandigarh for Canada, the UK, Australia, USA and New Zealand. Get help with admission, funds and visa filing.",
       h1: "Best Study Visa Consultant in Chandigarh to Turn Your Study Abroad Dream into Reality",
-      canonical: `${BASE_URL}/services/service-study-abroad-chandigarh`
+      canonical: `${BASE_URL}/services/study-visa`
     },
-    "service-schooling-visa-chandigarh": {
+    "schooling-visa": {
       title: "Best Schooling Visa Consultants in Chandigarh | Dreamway Education",
       description: "Dreamway Education, the best schooling visa consultants in Chandigarh, guides your child from school admission and guardianship to visa filing for Canada, the UK and USA.",
       h1: "Best Schooling Visa Consultants in Chandigarh for Your Child's Future Abroad",
-      canonical: `${BASE_URL}/services/service-schooling-visa-chandigarh`
+      canonical: `${BASE_URL}/services/schooling-visa`
     },
     "visitor-visa": {
       title: "Best Visitor Visa Consultants in Chandigarh | Dreamway Education",
@@ -65,11 +65,11 @@ export const seoData = {
       h1: "Best Visitor Visa Consultants in Chandigarh for Hassle-Free Family Visits",
       canonical: `${BASE_URL}/services/visitor-visa`
     },
-    "service-tourist-visa-chandigarh": {
+    "tourist-visa": {
       title: "Best Tourist Visa Consultants in Chandigarh | Dreamway Education Experts",
       description: "Dreamway Education, the best tourist visa consultants in Chandigarh, plans your trip paperwork with itinerary help, funds proof, document checks and complete visa filing.",
       h1: "Best Tourist Visa Consultants in Chandigarh for Stress-Free Holidays Abroad",
-      canonical: `${BASE_URL}/services/service-tourist-visa-chandigarh`
+      canonical: `${BASE_URL}/services/tourist-visa`
     },
     "dependent-visa": {
       title: "Best Dependent Visa Consultants in Chandigarh | Dreamway Education",
@@ -77,17 +77,17 @@ export const seoData = {
       h1: "Best Dependent Visa Consultants in Chandigarh for Reuniting Your Family Abroad",
       canonical: `${BASE_URL}/services/dependent-visa`
     },
-    "service-business-visa-chandigarh": {
+    "business-visa": {
       title: "Best Business Visa Consultants in Chandigarh | Dreamway Education",
       description: "Grow your company overseas with the best business visa consultants in Chandigarh. Dreamway Education prepares your invitation, finances and application for trade visits.",
       h1: "Best Business Visa Consultants in Chandigarh for Smooth Global Business Travel",
-      canonical: `${BASE_URL}/services/service-business-visa-chandigarh`
+      canonical: `${BASE_URL}/services/business-visa`
     },
-    "service-permanent-residency-pr-chandigarh": {
+    "permanent-residency": {
       title: "PR Visa Consultants in Chandigarh | Dreamway Education Immigration",
       description: "Settle abroad for good with PR visa consultants in Chandigarh. Dreamway Education checks your eligibility, builds your profile and files your PR application with care.",
       h1: "PR Visa Consultants in Chandigarh to Help You Settle Abroad Permanently",
-      canonical: `${BASE_URL}/services/service-permanent-residency-pr-chandigarh`
+      canonical: `${BASE_URL}/services/permanent-residency`
     }
   }
 };

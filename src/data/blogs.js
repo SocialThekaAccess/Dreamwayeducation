@@ -1,6 +1,255 @@
 // Blog posts data
 export const blogs = [
   {
+    id: 5,
+    slug: "ielts-coaching-visa-consultants-chandigarh-2027",
+    title: "Plan your 2027 applications with IELTS coaching and visa consultants in Chandigarh",
+    metaTitle: "IELTS Coaching and Visa Consultants in Chandigarh | 2027 Guide",
+    metaDescription: "Planning to go abroad in 2027? See what to ask IELTS coaching and visa consultants in Chandigarh about test scores, UK visit visas and Canada PR before you pay a rupee.",
+    excerpt: "A new year is when many families in the tricity decide that this is the year. This guide sets out a practical order of work for 2027 covering English tests, UK visit visa and Canada PR.",
+    author: "Dreamway Education Team",
+    date: "2026-12-31",
+    readTime: "12 min read",
+    category: "IELTS & Visa Planning",
+    tags: ["IELTS", "UK Visit Visa", "Canada PR", "2027 Planning"],
+    featured: true,
+    image: "/Plan your 2027 applications with IELTS coaching and visa consultants in Chandigarh.png",
+    content: `
+<p>A new year is when many families in the tricity decide that this is the year. One person wants to see cousins in London. Another wants to move to Canada for good. A third has been putting off an English test since college. These plans look different, but they fail for the same reasons: a late start, an expired score, a thin bank file or a form that does not match the documents behind it.</p>
+
+<p>This guide sets out a practical order of work for 2027. It covers the English test, the UK visit visa and Canada permanent residence, and it ends with questions to ask before you choose an adviser.</p>
+
+<h2>Start with the goal, not the test</h2>
+
+<p>Many applicants book a language test first and decide on a visa later. That can cost a second test fee. Write down three things before you book anything: the country, the purpose of travel and the month you need to be there.</p>
+
+<p>The purpose decides the paperwork. A two-week holiday needs proof that you will return home. A degree needs an admission offer. Permanent residence needs a points profile, work history and language results. Once the purpose is clear, you can count backwards from your travel month and see what must happen first.</p>
+
+<h2>Choosing the right English test</h2>
+
+<p>Good <a href="/services/study-visa">IELTS coaching and visa consultants in Chandigarh</a> should ask what the score is for before they talk about batches or band targets. IELTS comes in more than one version, and the wrong one can make a strong score useless.</p>
+
+<p>For Canada's Express Entry system, you need IELTS General Training. The Academic version is not the one to book, and a One Skill Retake is not accepted for Express Entry. Your results must also be less than two years old.</p>
+
+<p>Universities often ask for IELTS Academic, and each one sets its own minimum. Check the course page before you book. A tourist visiting the UK does not normally need an IELTS score at all.</p>
+
+<p>Budget for the fee too. The full test was ₹19,000 in India through 2026, and a higher fee of ₹20,900 was proposed from 1 January 2027. Confirm the current amount when you book. Paper-based testing has also ended in India, so practise typing your essays under timed conditions.</p>
+
+<h2>A realistic preparation plan</h2>
+
+<p>Take a full mock test in week one. It shows which of the four skills is holding you back, and that is where most study hours should go.</p>
+
+<ul>
+<li><strong>Listening:</strong> practise hearing each recording once, then check spelling and word limits.</li>
+<li><strong>Reading:</strong> learn to locate answers quickly instead of reading every line with equal care.</li>
+<li><strong>Writing:</strong> get essays marked by a trainer, because self-marking tends to miss repeated errors.</li>
+<li><strong>Speaking:</strong> record yourself, listen back and work on pauses and clarity rather than rare words.</li>
+</ul>
+
+<p>Book the real test only after two or three mock scores sit at or above your target. Leave room for a second attempt before any deadline.</p>
+
+<h2>Planning a UK holiday or family visit</h2>
+
+<p>A <a href="/services/tourist-visa">UK tourist visa consultant in Chandigarh</a> can help you present a clear, honest file, but the decision belongs to UK Visas and Immigration. No consultant can promise approval.</p>
+
+<p>The Standard Visitor visa costs £135 for up to six months, and you can apply up to three months before travel. The published processing time from outside the UK is three weeks. That clock starts after your identity check or biometrics appointment, so do not plan around the minimum. The UK government also advises against booking travel until you have a decision.</p>
+
+<p>Prepare documents that answer three questions. Why are you going? Who is paying? Why will you come back?</p>
+
+<ul>
+<li>A valid passport and a day-by-day outline of the trip</li>
+<li>Bank statements that show a steady income, with large recent deposits explained</li>
+<li>A letter from your employer with approved leave, or business registration and tax records</li>
+<li>An invitation letter and the host's status documents for a family visit</li>
+<li>Evidence of ties at home, such as a job, studies, property or dependants</li>
+</ul>
+
+<p>Make sure every figure agrees. A salary in your employer's letter should match the credits in your bank statement. If you have had a visa refused before, declare it and explain what has changed.</p>
+
+<h2>Looking at permanent residence in Canada</h2>
+
+<p>People searching for the <a href="/services/permanent-residency">Best immigration consultants for Canada in Chandigarh</a> often want one answer: what are my chances? A useful adviser replies with a calculation and its assumptions, not a slogan.</p>
+
+<p>Express Entry ranks candidates on factors such as age, education, language ability and skilled work experience. Language is one of the few you can improve within months. For many programs the benchmark to watch is CLB 7, which means at least 6.0 in each IELTS General Training skill. Scores above that can add more points.</p>
+
+<p>The rules also changed recently. From 3 November 2026, Canada changed how points are given for Canadian work experience and job offers, with a focus on high-wage occupations. An assessment made before that date should be checked again.</p>
+
+<p>Meeting the minimum lets you enter the pool. It does not guarantee an invitation. Ask about provincial nominee programs and category-based rounds as well, and keep a backup plan.</p>
+
+<p>Collect slow documents early: work reference letters with duties and hours, an educational credential assessment if your degree is from India, and proof of funds where your program requires it.</p>
+
+<h2>How to judge a consultancy</h2>
+
+<p>Lists of the <a href="/">Best visa consultants in Chandigarh</a> are easy to find and hard to verify. Use your own checks instead.</p>
+
+<ul>
+<li>Ask which official rule supports the advice you are given.</li>
+<li>Get the services, fees and refund terms in writing.</li>
+<li>Separate the consultancy fee from government, test and biometrics fees.</li>
+<li>If someone offers to represent you for Canadian immigration, ask for their licence number and check it on the public register of the College of Immigration and Citizenship Consultants.</li>
+<li>Refuse any offer to create bank balances, job letters or certificates. False documents can lead to refusal and a ban.</li>
+<li>Keep your own login details and copies of every submission.</li>
+</ul>
+
+<p>A trustworthy adviser will also tell you when your profile is not ready. Hearing that early is far cheaper than a refusal.</p>
+
+<h2>Your 2027 timeline at a glance</h2>
+
+<table>
+<tr><th>When</th><th>What to do</th></tr>
+<tr><td>Month 1</td><td>Fix your goal, check passport validity, take a mock test</td></tr>
+<tr><td>Months 2 and 3</td><td>Prepare for IELTS, gather employment and education papers</td></tr>
+<tr><td>Month 4</td><td>Sit the test, review your eligibility with real scores</td></tr>
+<tr><td>Month 5 onwards</td><td>File the application or create your Express Entry profile</td></tr>
+<tr><td>Before travel</td><td>Recheck fees, processing times and rule changes</td></tr>
+</table>
+
+<p>A UK holiday can move much faster than this. Permanent residence can take considerably longer.</p>
+
+<h2>Common questions</h2>
+
+<p><strong>Can I use one IELTS result for several purposes?</strong> Sometimes. It depends on the test version, the minimum scores and the date. Check each destination's rule before relying on an old result.</p>
+
+<p><strong>Does a high bank balance guarantee a UK visitor visa?</strong> No. Officers look at where the money came from and whether the whole story makes sense.</p>
+
+<p><strong>Should I wait for the rules to settle?</strong> Rules change often, so waiting rarely removes uncertainty. Prepare the documents that stay useful and confirm the details before filing.</p>
+
+<h2>Take the first step</h2>
+
+<p>Dreamway Education Provider helps with study, visitor, dependent, business and PR visa applications from its office at SCO 167, Top Floor, Sector 37C, Chandigarh. Bring your passport, education records, work history and any earlier test scores or refusal letters. Write to info@dreamwayeducation.com to arrange a discussion about your 2027 plan.</p>
+`
+  },
+  {
+    id: 6,
+    slug: "overseas-schooling-opportunities-indian-students",
+    title: "What parents should check before choosing overseas schooling opportunities for Indian students",
+    metaTitle: "Overseas Schooling Opportunities for Indian Students Explained",
+    metaDescription: "A parent's guide to overseas schooling opportunities for Indian students in Canada, covering study permits, custodians, funds, age rules and visa paperwork for 2027.",
+    excerpt: "Sending a child to school in another country is a different decision from sending a young adult to university. This guide explains who needs a study permit, who can care for your child, what money to show and how to plan the move.",
+    author: "Dreamway Education Team",
+    date: "2026-12-31",
+    readTime: "14 min read",
+    category: "Schooling Visa",
+    tags: ["Schooling Visa", "Canada", "Minor Students", "Custodian", "K-12"],
+    featured: true,
+    image: "/What parents should check before choosing overseas schooling opportunities for Indian students.png",
+    content: `
+<p>Sending a child to school in another country is a different decision from sending a young adult to university. The student is still a minor. Someone has to be responsible for meals, health, school meetings and emergencies, and the visa file has to show who that is.</p>
+
+<p>Canada is a common choice for Indian families, so this guide uses its rules. It explains who needs a study permit, who can care for your child, what money to show and how to plan the move.</p>
+
+<h2>Why families look at school education abroad</h2>
+
+<p>Parents usually mention a few hopes: confident English or French, a wider choice of subjects, project-based learning and an early start in a new culture. These can be good reasons. They should still be weighed against the child's temperament, the family budget and the distance from home.</p>
+
+<p>The most useful <a href="/services/schooling-visa">Overseas schooling opportunities for Indian students</a> are the ones that fit the child, not the ones with the most impressive brochure. Ask your son or daughter what they expect. A teenager who wants to go will usually settle faster than one who has been told to go.</p>
+
+<p>Be clear about one thing from the start. A school study permit is temporary. It does not give your child or your family permanent residence.</p>
+
+<h2>Does your child need a study permit?</h2>
+
+<p>It depends on how long the course lasts and who the child is travelling with. A child coming from outside Canada generally needs a study permit to study for more than six months. A shorter course may not need one, although you can still apply before travel.</p>
+
+<p>The school's letter of acceptance is usually the first document to secure. An exception can apply when a child applies from outside Canada along with parents who are applying for their own study or work permit.</p>
+
+<p>There is some good news on paperwork. Students from kindergarten to grade 12 do not need a provincial attestation letter, the document that many college applicants must obtain under Canada's student cap. You still need to show that the exemption applies.</p>
+
+<p>Also note the validity. A primary school permit is issued for one year and can be renewed, while a secondary school permit can last up to four years. Put the expiry date in your calendar and apply to extend well ahead, ideally at least 90 days before.</p>
+
+<h2>Who will look after your child?</h2>
+
+<p>A child under 17 must either travel with a parent or legal guardian, or have a custodian in Canada. The custodian must be a responsible adult who is a Canadian citizen or permanent resident. At 17 and above a custodian is optional, but a visa officer may still ask for one.</p>
+
+<p>The Custodianship Declaration, form IMM 5646, goes with the application. It has two parts. The custodian's page is notarised in Canada, and the parents' page is notarised in India.</p>
+
+<p>Choose this person with great care. A distant acquaintance who agrees to sign is not the same as an adult who will answer the phone at midnight. Before you appoint anyone, ask:</p>
+
+<ul>
+<li>How far do they live from the school and the child's home?</li>
+<li>Who steps in if they travel or move?</li>
+<li>Can they attend school meetings and medical visits?</li>
+<li>How often will they update you?</li>
+</ul>
+
+<h2>Can a parent go along?</h2>
+
+<p>Some parents apply to accompany a young child, usually on a visitor visa. A visitor visa does not by itself allow the parent to work in Canada. Approval for the child does not guarantee approval for the parent, and each application is assessed on its own facts.</p>
+
+<p>If one parent is travelling and the other is staying in India, prepare a signed and notarised consent letter from the parent who stays behind. Where there is a custody order or only one legal guardian, carry the supporting papers.</p>
+
+<h2>Planning the budget</h2>
+
+<p>School fees for international students vary widely by province, school board and grade, so ask each school for a written annual figure. Then add living costs, health insurance, uniforms or supplies, travel and custodian charges.</p>
+
+<p>Canada also expects proof that you can pay. For applications made outside Quebec from 1 September 2026, the living-cost requirement is CAD 23,448 for one person, CAD 29,192 for two and CAD 35,888 for three. Tuition and travel are extra. The number of family members moving changes the total, so confirm which figure applies to your case.</p>
+
+<p>The source of money matters as much as the amount. Keep bank statements, income tax returns, salary or business records and any education loan papers together. Explain large or sudden deposits in writing, with evidence.</p>
+
+<h2>Documents to collect early</h2>
+
+<p>Starting with a checklist is where <a href="/services/schooling-visa">Schooling visa assistance for international students</a> proves its worth, because one missing signature can hold up a whole file.</p>
+
+<ul>
+<li>Valid passports for the child and any travelling parent</li>
+<li>The school's letter of acceptance and fee receipts</li>
+<li>Birth certificate showing both parents' names</li>
+<li>Recent school report cards and transfer records</li>
+<li>The custodianship declaration, where needed</li>
+<li>Parental consent letter and any custody documents</li>
+<li>Proof of funds and proof of relationship to the sponsor</li>
+<li>Photographs, and a medical exam if one is required</li>
+<li>A short letter explaining the study plan and care arrangements</li>
+</ul>
+
+<p>Documents that are not in English or French need a certified translation. Check that the spelling of names and dates of birth is identical on every paper.</p>
+
+<h2>Choosing a school and a city</h2>
+
+<p>Look beyond rankings. Confirm that the school can accept international students for your child's grade. Ask about English language support, how new students are settled in, attendance reporting and what happens in an emergency.</p>
+
+<p>Think about the age of majority too. It is 18 in provinces such as Ontario and Alberta, and 19 in others including British Columbia and Nova Scotia. This affects how long your child is legally treated as a minor.</p>
+
+<h2>Preparing your child for the first few months</h2>
+
+<p>A visa approval is the start of the move, not the end of it. The first term can be hard, even for a confident child. New accents, unfamiliar food, early darkness in winter and a different classroom style all arrive at once.</p>
+
+<p>Begin preparing before departure. Let your child practise small tasks alone, such as packing a school bag, handling a little money, using public transport with supervision and speaking to adults about a problem. Make sure they can recite or find your phone number and the custodian's address.</p>
+
+<p>Agree on a routine for staying in touch. A short, regular call often works better than long calls at odd hours, since India and Canada are many time zones apart. Choose times that do not cut into sleep or school.</p>
+
+<p>Also decide how you will notice trouble. Changes in sleep, appetite, attendance or marks deserve attention. Ask the school who the student should approach for support, and share that name with your child and the custodian.</p>
+
+<p>Finally, keep copies of the passport, study permit, insurance card and emergency contacts in three places: with your child, with the custodian and with you. It takes a few minutes and saves real stress when a document goes missing.</p>
+
+<h2>A sensible timeline</h2>
+
+<ul>
+<li><strong>Nine to twelve months before:</strong> discuss the move, shortlist schools and set a budget.</li>
+<li><strong>Six to nine months before:</strong> apply for admission and identify a custodian.</li>
+<li><strong>Four to six months before:</strong> notarise forms, organise funds and file the study permit application.</li>
+<li><strong>Before departure:</strong> arrange insurance, accommodation, airport pickup and emergency contacts.</li>
+</ul>
+
+<p>Processing times change, so check the current estimate before you set any travel date.</p>
+
+<h2>Getting advice you can rely on</h2>
+
+<p>Families comparing <a href="/services/study-visa">Study visa consultants for Canada in Chandigarh</a> should ask how often they handle applications for minors. A college file and a school file are not the same.</p>
+
+<p>The <a href="/">Best immigration Consultants in Chandigarh</a> for your family will put fees in writing, explain the risks, show you every form before it is filed and never promise a visa. For paid representation on a Canadian application, check the representative's licence on the College of Immigration and Citizenship Consultants public register.</p>
+
+<h2>Common questions</h2>
+
+<p><strong>Can my child go without either parent?</strong> Yes, if the care arrangements meet the rules, including a custodian where required.</p>
+
+<p><strong>Will a school permit help with university later?</strong> Canadian school experience may help your child adjust, but a later university application is assessed under the rules in force then.</p>
+
+<p><strong>Do I need to show funds for the full course?</strong> No, but you must show that you can cover at least the first year's tuition and living costs for each family member travelling.</p>
+
+<p><strong>Can we apply from inside Canada?</strong> If your child and family are already in Canada on another status, different rules may apply. Check eligibility carefully or consult an immigration professional.</p>
+`
+  },
+  {
     id: 1,
     slug: "study-visa-consultants-canada-chandigarh-2026",
     title: "Study Visa Consultants for Canada in Chandigarh: A 2026 Roadmap for Study Permits, PAL and PGWP",
@@ -17,7 +266,7 @@ export const blogs = [
     content: `
 <p>A few years ago, getting a Canadian study permit felt like a predictable checklist: secure an offer, show a modest amount of money, submit the application. That world has changed. Canada now caps the number of new study permits, most college and undergraduate applicants need a provincial attestation letter before they can apply, and the post-study work rules depend heavily on what you study and how well you score in English or French. For students and parents in Chandigarh, Mohali and Panchkula, one wrong choice of programme can affect the next five years.</p>
 
-<p>This guide walks through the rules that matter in 2026 and shows how <a href="/services/service-study-abroad-chandigarh">study visa consultants for Canada in Chandigarh</a> can help you turn them into a practical plan. It is written as a roadmap, so you can see which decision comes first, which comes next and where students commonly slip.</p>
+<p>This guide walks through the rules that matter in 2026 and shows how <a href="/services/study-visa">study visa consultants for Canada in Chandigarh</a> can help you turn them into a practical plan. It is written as a roadmap, so you can see which decision comes first, which comes next and where students commonly slip.</p>
 
 <h2>Step 1: Understand the Cap and the PAL or TAL</h2>
 
@@ -163,7 +412,7 @@ export const blogs = [
     featured: true,
     image: "/Best Schooling Visa Consultants in Chandigarh A Parent's Guide to Sending Your Child Abroad for School.png",
     content: `
-<p>Sending a child abroad for university is a big decision. Sending a child abroad for school is bigger. The student is younger, the stakes are emotional as well as financial and the legal requirements are different. Many parents in Chandigarh begin this journey with a search for the <a href="/services/service-schooling-visa-chandigarh">best schooling visa consultants in Chandigarh</a>, but the more important question comes first: is overseas schooling right for my child, and for our family?</p>
+<p>Sending a child abroad for university is a big decision. Sending a child abroad for school is bigger. The student is younger, the stakes are emotional as well as financial and the legal requirements are different. Many parents in Chandigarh begin this journey with a search for the <a href="/services/schooling-visa">best schooling visa consultants in Chandigarh</a>, but the more important question comes first: is overseas schooling right for my child, and for our family?</p>
 
 <p>This guide is written for parents. It starts with the decision itself, then explains how the UK and Canada treat school-age students, what to prepare and how to choose advisers you can trust.</p>
 
@@ -342,7 +591,7 @@ export const blogs = [
 
 <p><strong>Welfare.</strong> Think about the child's age, language, friendships and stability. Moving mid-year, mid-board exams or during a key school stage deserves careful thought.</p>
 
-<p>Families thinking of enrolling a child in a boarding school abroad should treat that as a separate route with its own visa category and requirements, as described in our guide to <a href="/services/service-schooling-visa-chandigarh">schooling abroad</a>.</p>
+<p>Families thinking of enrolling a child in a boarding school abroad should treat that as a separate route with its own visa category and requirements, as described in our guide to <a href="/services/schooling-visa">schooling abroad</a>.</p>
 
 <h2>Three Family Scenarios</h2>
 
@@ -390,7 +639,7 @@ export const blogs = [
 
 <h2>Study Visa Consultant in Chandigarh: Questions Specific to Families</h2>
 
-<p>A <a href="/services/service-study-abroad-chandigarh">study visa consultant in Chandigarh</a> should be able to answer these without hesitation.</p>
+<p>A <a href="/services/study-visa">study visa consultant in Chandigarh</a> should be able to answer these without hesitation.</p>
 
 <ul>
 <li>Which of my shortlisted courses allow dependants, and for which dependants?</li>
@@ -529,7 +778,7 @@ export const blogs = [
 
 <h2>Special Notes for School Visas</h2>
 
-<p>A refused school visa is especially stressful because the child's term may already be planned. A <a href="/services/service-schooling-visa-chandigarh">schooling visa consultant in Chandigarh</a> can help you examine what went wrong, but the most common fixes involve the fundamentals.</p>
+<p>A refused school visa is especially stressful because the child's term may already be planned. A <a href="/services/schooling-visa">schooling visa consultant in Chandigarh</a> can help you examine what went wrong, but the most common fixes involve the fundamentals.</p>
 
 <ul>
 <li><strong>Consent and legal documents.</strong> Make sure both parents' consent is clear and that documents are consistent.</li>

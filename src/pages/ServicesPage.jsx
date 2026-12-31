@@ -7,14 +7,14 @@ import { serviceContent } from "../data/serviceContent";
 import CtaBanner from "../components/sections/CtaBanner";
 
 const iconMap = {
-  "visitor-visa":                              Plane,
-  "service-study-abroad-chandigarh":           GraduationCap,
-  "service-schooling-visa-chandigarh":         BookOpen,
-  "service-permanent-residency-pr-chandigarh": Home,
-  "service-tourist-visa-chandigarh":           Plane,
-  "service-business-visa-chandigarh":          Briefcase,
-  "dependent-visa":                            Heart,
-  "application-formalities":                  FileText,
+  "visitor-visa":        Plane,
+  "study-visa":          GraduationCap,
+  "schooling-visa":      BookOpen,
+  "permanent-residency": Home,
+  "tourist-visa":        Plane,
+  "business-visa":       Briefcase,
+  "dependent-visa":      Heart,
+  "application-formalities":   FileText,
   "visa-file-preparation":                    FileText,
   "travel-ticket-services":                   Plane,
   "education-loan":                           CreditCard,
